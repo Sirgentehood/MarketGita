@@ -2,7 +2,7 @@ ticker,Company Name,Industry,sector,is_fo_stock,fo_category,stage,overall_setup_
 TRUALT.NS,TruAlt Bioenergy Limited,Oil & Gas Refining & Marketing,Energy,False,Cash,Stage 4,watchlist,29.36,15.04,32.64,5.8,-15.64,337.7
 JUBLINGREA.NS,Jubilant Ingrevia Limited,Specialty Chemicals,Basic Materials,False,Cash,Not Sure,watchlist,51.28,14.89,15.59,19.93,-5.64,662.4
 FINEORG.NS,Fine Organic Industries Limited,Specialty Chemicals,Basic Materials,False,Cash,Stage 2,watchlist,60.05,10.02,13.93,30.26,77.47,7271.5
-BBL.NS,Bharat Bijlee Limited,Electrical Equipment & Parts,Industrials,False,Cash,Stage 2 Failed,watchlist,31.73,8.94,15.06,16.64,6.58,2815.0
+BBL.NS,Bharat Bijlee Limited,Electrical Equipment & Parts,Industrials,False,Cash,Stage 1,watchlist,31.73,8.94,15.06,16.64,6.58,2815.0
 KIOCL.NS,KIOCL Limited,Steel,Basic Materials,False,Cash,Stage 4,watchlist,23.25,7.47,7.08,1.97,-20.21,324.25
 GMDCLTD.NS,Gujarat Mineral Development Corporation Limited,Energy,Energy,False,Cash,Stage 4,watchlist,22.15,7.46,6.49,1.47,-21.64,461.85
 INDOTECH.NS,Indo Tech Transformers Limited,Electrical Equipment & Parts,Industrials,False,Cash,Stage 4,watchlist,9.42,7.13,8.67,2.43,50.44,2338.2
@@ -181,7 +181,7 @@ SANOFICONR.NS,Sanofi Consumer Healthcare India Limited,Drug Manufacturers - Gene
 VARROC.NS,Varroc Engineering Limited,Auto Parts,Consumer Cyclical,False,Cash,Stage 2 Failed,watchlist,31.5,0.79,-0.16,-1.94,28.68,779.95
 ABSLAMC.NS,Aditya Birla Sun Life AMC Limited,Asset Management,Financial Services,False,Cash,Stage 4,watchlist,12.9,0.78,0.88,-8.31,6.84,879.05
 ASHOKA.NS,Ashoka Buildcon Limited,Engineering & Construction,Industrials,False,Cash,Stage 4,watchlist,10.34,0.77,-6.34,-10.37,-38.8,102.74
-GUFICBIO.NS,Gufic Biosciences Limited,Drug Manufacturers - Specialty & Generic,Healthcare,False,Cash,Stage 2 Failed,watchlist,16.18,0.75,-0.06,-0.93,19.98,409.5
+GUFICBIO.NS,Gufic Biosciences Limited,Drug Manufacturers - Specialty & Generic,Healthcare,False,Cash,Stage 1,watchlist,16.18,0.75,-0.06,-0.93,19.98,409.5
 BALRAMCHIN.NS,Balrampur Chini Mills Limited,Consumer Defensive,Consumer Defensive,False,Cash,Stage 2 Failed,watchlist,23.82,0.72,-1.15,5.74,48.5,646.9
 HIRECT.NS,Hind Rectifiers Limited,Electrical Equipment & Parts,Industrials,False,Cash,Stage 4,watchlist,7.84,0.69,-5.69,-22.89,-14.04,645.25
 SGFIN.NS,SG Finserve Limited,Capital Markets,Financial Services,False,Cash,Stage 2 Failed,watchlist,16.4,0.68,-3.33,-0.58,54.11,626.55
@@ -225,7 +225,7 @@ ASHIANA.NS,Ashiana Housing Limited,Real Estate,Real Estate,False,Cash,Stage 1,wa
 CHAMBLFERT.NS,Chambal Fertilizers & Chemicals Limited,Agricultural Inputs,Basic Materials,False,Cash,Stage 4,watchlist,7.78,0.43,-0.61,-8.42,-28.31,335.35
 TFCILTD.NS,Tourism Finance Corporation of India Limited,Credit Services,Financial Services,False,Cash,Stage 2,watchlist,56.61,0.42,-3.74,-7.22,134.56,161.12
 FIRSTCRY.NS,Brainbees Solutions Limited,Consumer Cyclical,Consumer Cyclical,False,Cash,Stage 4,watchlist,40.33,0.42,8.22,4.07,-40.13,171.86
-GMRAIRPORT.NS,GMR AIRPORTS LIMITED,Industrials,Industrials,True,F&O,Stage 2 Failed,watchlist,33.82,0.4,-0.61,-10.05,-12.48,92.33
+GMRAIRPORT.NS,GMR AIRPORTS LIMITED,Industrials,Industrials,True,F&O,Stage 4,watchlist,33.82,0.4,-0.61,-10.05,-12.48,92.33
 BALMLAWRIE.NS,Balmer Lawrie & Company Limited,Conglomerates,Industrials,False,Cash,Stage 4,watchlist,15.37,0.39,-1.47,-2.07,-8.5,160.99
 TITAGARH.NS,TITAGARH RAIL SYSTEMS LIMITED,Industrials,Industrials,False,Cash,Stage 4,watchlist,8.94,0.39,0.48,-4.42,-19.15,712.05
 IOC.NS,Indian Oil Corporation Limited,Oil & Gas Refining & Marketing,Energy,True,F&O,Stage 2,watchlist,44.9,0.38,3.0,-0.74,-9.66,146.69
@@ -655,7 +655,7 @@ MAZDOCK.NS,Mazagon Dock Shipbuilders Limited,Aerospace & Defense,Industrials,Tru
 JUBLFOOD.NS,Jubilant Foodworks Limited,Consumer Cyclical,Consumer Cyclical,True,F&O,Stage 4,watchlist,21.99,-1.2,-3.41,-4.04,-25.22,412.45
 AMBER.NS,Amber Enterprises India Limited,"Furnishings, Fixtures & Appliances",Consumer Cyclical,True,F&O,Stage 4,watchlist,9.85,-1.2,-2.85,-8.62,-1.64,6342.0
 RRKABEL.NS,R R Kabel Limited,Electrical Equipment & Parts,Industrials,False,Cash,Stage 4,watchlist,8.91,-1.2,-3.56,-13.77,6.32,1553.1
-CHENNPETRO.NS,Chennai Petroleum Corporation Limited,Oil & Gas Refining & Marketing,Energy,False,Cash,Stage 2 Failed,watchlist,24.31,-1.21,1.32,-15.16,46.48,1159.4
+CHENNPETRO.NS,Chennai Petroleum Corporation Limited,Oil & Gas Refining & Marketing,Energy,False,Cash,Stage 1,watchlist,24.31,-1.21,1.32,-15.16,46.48,1159.4
 PIIND.NS,PI Industries Limited,Agricultural Inputs,Basic Materials,True,F&O,Stage 4,watchlist,5.36,-1.21,-4.27,-18.91,-60.09,1278.0
 INDOSTAR.NS,IndoStar Capital Finance Limited,Credit Services,Financial Services,False,Cash,Stage 4,watchlist,4.0,-1.21,-5.25,-2.28,-27.4,175.26
 SCHAEFFLER.NS,Schaeffler India Limited,Auto Parts,Consumer Cyclical,False,Cash,Stage 4,watchlist,19.89,-1.22,-0.99,2.52,-3.84,3691.7
@@ -674,7 +674,7 @@ EDELWEISS.NS,Edelweiss Financial Services Limited,Financial Services,Financial S
 KDDL.NS,KDDL Limited,Luxury Goods,Consumer Cyclical,False,Cash,Stage 2,watchlist,50.82,-1.28,-1.84,-4.67,75.54,4319.4
 TMPV.NS,Tata Motors Passenger Vehicles Limited,Auto Manufacturers,Consumer Cyclical,True,F&O,Stage 4,watchlist,42.8,-1.28,-1.67,-4.71,-31.49,249.75
 KEI.NS,KEI Industries Limited,Electrical Equipment & Parts,Industrials,True,F&O,Stage 4,watchlist,17.88,-1.28,-4.88,-3.55,-21.88,3522.4
-SHREECEM.NS,SHREE CEMENT LIMITED,Building Materials,Basic Materials,True,F&O,Stage 2 Failed,watchlist,9.86,-1.28,-5.74,-12.87,-17.82,21995.0
+SHREECEM.NS,SHREE CEMENT LIMITED,Building Materials,Basic Materials,True,F&O,Stage 4,watchlist,9.86,-1.28,-5.74,-12.87,-17.82,21995.0
 PRESTIGE.NS,Prestige Estates Projects Limited,Real Estate,Real Estate,True,F&O,Stage 2,watchlist,53.85,-1.29,-2.54,-1.74,3.35,1655.7
 VADILALIND.NS,Vadilal Industries Limited,Packaged Foods,Consumer Defensive,False,Cash,Stage 2,watchlist,61.88,-1.3,5.98,13.13,59.96,7801.0
 GRAPHITE.NS,Graphite India Limited,Electrical Equipment & Parts,Industrials,False,Cash,Stage 2,watchlist,40.95,-1.31,-2.31,-1.37,22.22,783.55
@@ -722,7 +722,7 @@ ARVIND.NS,Arvind Limited,Textile Manufacturing,Consumer Cyclical,False,Cash,Stag
 SANDHAR.NS,Sandhar Technologies Limited,Auto Parts,Consumer Cyclical,False,Cash,Stage 4,watchlist,25.87,-1.44,-3.85,-7.15,-13.88,463.8
 SMLMAH.NS,SML Mahindra Limited,Auto Manufacturers,Consumer Cyclical,False,Cash,Stage 4,watchlist,19.1,-1.44,1.05,-8.77,4.2,4240.6
 EBGNG.NS,GNG Electronics Limited,Technology,Technology,False,Cash,Stage 4,watchlist,9.35,-1.44,-1.62,-12.29,38.76,430.5
-BOSCH-HCIL.NS,BOSCH HOME COMFORT INDIA LIMITED,"Furnishings, Fixtures & Appliances",Consumer Cyclical,False,Cash,Stage 2 Failed,watchlist,6.59,-1.44,-0.88,-6.5,12.78,1603.2
+BOSCH-HCIL.NS,BOSCH HOME COMFORT INDIA LIMITED,"Furnishings, Fixtures & Appliances",Consumer Cyclical,False,Cash,Stage 1,watchlist,6.59,-1.44,-0.88,-6.5,12.78,1603.2
 QPOWER.NS,Quality Power Electrical Equipments Limited,Electrical Equipment & Parts,Industrials,False,Cash,Stage 2,watchlist,45.71,-1.45,-2.17,14.97,108.76,1694.6
 TRIVENI.NS,Triveni Engineering & Industries Limited,Consumer Defensive,Consumer Defensive,False,Cash,Stage 4,watchlist,42.13,-1.45,-1.33,7.42,-35.0,246.11
 IREDA.NS,Indian Renewable Energy Development Agency Limited,Credit Services,Financial Services,True,F&O,Stage 4,watchlist,22.41,-1.45,-0.68,-7.78,-16.45,115.05
@@ -741,7 +741,7 @@ MOSCHIP.NS,Moschip Technologies Limited,Technology,Technology,False,Cash,Stage 4
 INOXINDIA.NS,INOX India Limited,Specialty Industrial Machinery,Industrials,False,Cash,Stage 2,watchlist,51.89,-1.5,0.01,25.71,141.71,2686.8
 LUXIND.NS,Lux Industries Limited,Apparel Manufacturing,Consumer Cyclical,False,Cash,Stage 1,watchlist,36.29,-1.5,-4.78,-2.43,1.44,1126.4
 EMIL.NS,Electronics Mart India Limited,Consumer Cyclical,Consumer Cyclical,False,Cash,Stage 1,watchlist,11.94,-1.5,-9.33,-2.71,21.46,129.5
-POLYPLEX.NS,Polyplex Corporation Limited,Specialty Chemicals,Basic Materials,False,Cash,Stage 4,watchlist,28.77,-1.51,-6.66,-11.75,6.91,882.9
+POLYPLEX.NS,Polyplex Corporation Limited,Specialty Chemicals,Basic Materials,False,Cash,Stage 4,watchlist,29.11,-1.51,-6.66,-11.75,6.91,882.9
 SAMBHV.NS,Sambhv Steel Tubes Limited,Steel,Basic Materials,False,Cash,Stage 2,watchlist,59.86,-1.52,-1.21,6.79,90.69,183.31
 RUSTOMJEE.NS,Keystone Realtors Limited,Real Estate,Real Estate,False,Cash,Stage 1,watchlist,39.55,-1.52,3.74,12.2,-22.63,415.8
 HAPPYFORGE.NS,Happy Forgings Limited,Metal Fabrication,Industrials,False,Cash,Stage 2 Failed,watchlist,24.23,-1.52,-0.72,0.5,55.21,1789.6
@@ -883,7 +883,7 @@ ROSSTECH.NS,Rossell Techsys Limited,Aerospace & Defense,Industrials,False,Cash,S
 BHARTIARTL.NS,Bharti Airtel Limited,Telecom Services,Communication Services,True,F&O,Stage 2,watchlist,41.9,-2.51,-4.81,-8.38,-6.92,1940.0
 SHAKTIPUMP.NS,Shakti Pumps (India) Limited,Specialty Industrial Machinery,Industrials,False,Cash,Stage 4,watchlist,22.85,-2.54,-0.42,-1.69,-53.18,345.45
 INDGN.NS,Indegene Limited,Healthcare,Healthcare,False,Cash,Stage 2,watchlist,48.01,-2.55,-0.46,8.05,36.38,706.15
-KIMS.NS,Krishna Institute of Medical Sciences Limited,Medical Care Facilities,Healthcare,False,Cash,Stage 2 Failed,watchlist,20.77,-2.58,-0.78,-5.39,21.15,746.4
+KIMS.NS,Krishna Institute of Medical Sciences Limited,Medical Care Facilities,Healthcare,False,Cash,Stage 1,watchlist,20.77,-2.58,-0.78,-5.39,21.15,746.4
 UBL.NS,United Breweries Limited,Consumer Defensive,Consumer Defensive,False,Cash,Stage 4,watchlist,25.89,-2.6,-5.49,-4.3,-23.61,1219.7
 BERGEPAINT.NS,Berger Paints (I) Limited,Specialty Chemicals,Basic Materials,False,Cash,Stage 4,watchlist,18.82,-2.61,-3.14,-7.76,-19.72,425.2
 WIPRO.NS,Wipro Limited,Information Technology Services,Technology,True,F&O,Stage 4,watchlist,45.63,-2.64,-2.97,-3.66,-29.32,182.13
